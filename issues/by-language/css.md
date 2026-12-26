@@ -1,10 +1,10 @@
 # CSS issues
 
-**16** open issues (13 labeled for beginners) across **4** active CSS projects.
+**14** open issues (11 labeled for beginners) across **4** active CSS projects.
 
 [CSS quickstart](../../languages/html-css.md) · [RSS feed](https://radar.tanbirramim.com/feeds/css.xml)
 
-> Updated automatically on **2026-12-26 12:45 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-26 21:50 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://radar.tanbirramim.com/). New here? Start with the [guide](../../guide/README.md).
 
@@ -19,8 +19,6 @@
 | [\[ICON REQUEST\]: Power Pages](https://github.com/devicons/devicon/issues/1791) 💬 1 | [devicons/devicon](https://github.com/devicons/devicon) | 11.9k | 🟢 beginner | 2026-12-25 | [📘 guide](https://github.com/devicons/devicon/blob/HEAD/CONTRIBUTING.md) |
 | [\[ICON REQUEST\]: Million js](https://github.com/devicons/devicon/issues/1793) 💬 1 | [devicons/devicon](https://github.com/devicons/devicon) | 11.9k | 🟢 beginner | 2026-12-25 | [📘 guide](https://github.com/devicons/devicon/blob/HEAD/CONTRIBUTING.md) |
 | [\[ICON REQUEST\]: apache hive](https://github.com/devicons/devicon/issues/2153) | [devicons/devicon](https://github.com/devicons/devicon) | 11.9k | 🟢 beginner | 2026-12-25 | [📘 guide](https://github.com/devicons/devicon/blob/HEAD/CONTRIBUTING.md) |
-| [\[ICON REQUEST\]: Web Components](https://github.com/devicons/devicon/issues/2067) | [devicons/devicon](https://github.com/devicons/devicon) | 11.9k | 🟢 beginner | 2026-12-22 | [📘 guide](https://github.com/devicons/devicon/blob/HEAD/CONTRIBUTING.md) |
-| [\[ICON REQUEST\]: espressif](https://github.com/devicons/devicon/issues/2099) | [devicons/devicon](https://github.com/devicons/devicon) | 11.9k | 🟢 beginner | 2026-12-22 | [📘 guide](https://github.com/devicons/devicon/blob/HEAD/CONTRIBUTING.md) |
 | [\[ICON REQUEST\]: FastAPI New Icon](https://github.com/devicons/devicon/issues/2130) | [devicons/devicon](https://github.com/devicons/devicon) | 11.9k | 🟢 beginner | 2026-12-22 | [📘 guide](https://github.com/devicons/devicon/blob/HEAD/CONTRIBUTING.md) |
 | [\[ICON REQUEST\]: Fork](https://github.com/devicons/devicon/issues/2142) | [devicons/devicon](https://github.com/devicons/devicon) | 11.9k | 🟢 beginner | 2026-12-22 | [📘 guide](https://github.com/devicons/devicon/blob/HEAD/CONTRIBUTING.md) |
 | [\[ICON REQUEST\]: HyperF framework](https://github.com/devicons/devicon/issues/2284) | [devicons/devicon](https://github.com/devicons/devicon) | 11.9k | 🟢 beginner | 2026-12-22 | [📘 guide](https://github.com/devicons/devicon/blob/HEAD/CONTRIBUTING.md) |

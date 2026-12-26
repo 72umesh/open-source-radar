@@ -837,6 +837,11 @@
    "avatar": "https://avatars.githubusercontent.com/u/313559198?v=4"
   },
   {
+   "login": "raghavjangid72309-svg",
+   "contributions": 1,
+   "avatar": "https://avatars.githubusercontent.com/u/324413081?v=4"
+  },
+  {
    "login": "raveniqe",
    "contributions": 1,
    "avatar": "https://avatars.githubusercontent.com/u/32569625?v=4"
@@ -1015,10 +1020,10 @@
  "stats": {
   "source": "GitHub API, merged pull requests on TanbirRamim/open-source-radar; outside = author is not the owner or a bot",
   "as_of": "2026-12-26",
-  "outside_contributors": 188,
-  "outside_merged_prs": 340,
-  "median_merge_minutes": 60,
-  "p75_merge_hours": 4.2,
+  "outside_contributors": 189,
+  "outside_merged_prs": 341,
+  "median_merge_minutes": 61,
+  "p75_merge_hours": 4.1,
   "p90_merge_hours": 17.6,
   "share_merged_within_24h": 0.935,
   "first_merge": "2026-09-15",
@@ -1027,16 +1032,22 @@
    "2026-09": 6,
    "2026-10": 106,
    "2026-11": 57,
-   "2026-12": 171
+   "2026-12": 172
   },
   "new_outside_contributors_per_month": {
    "2026-09": 6,
    "2026-10": 76,
    "2026-11": 32,
-   "2026-12": 74
+   "2026-12": 75
   }
  },
  "recent_merged": [
+  {
+   "number": 1051,
+   "title": "feat: add weekly digest page and RSS feed",
+   "login": "raghavjangid72309-svg",
+   "merged_at": "2026-12-26T17:28:10Z"
+  },
   {
    "number": 1012,
    "title": "docs(site): link weekly digest in footer and README (#996)",
@@ -1270,12 +1281,6 @@
    "title": "docs(guide/he): translate glossary to Hebrew",
    "login": "luckey8031",
    "merged_at": "2026-12-16T18:39:38Z"
-  },
-  {
-   "number": 928,
-   "title": "docs(guide/pl): translate glossary to Polish",
-   "login": "luckey8031",
-   "merged_at": "2026-12-16T18:38:36Z"
   }
  ],
  "good_first_issues": [

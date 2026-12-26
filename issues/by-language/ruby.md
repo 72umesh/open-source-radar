@@ -1,10 +1,10 @@
 # Ruby issues
 
-**83** open issues (51 labeled for beginners) across **27** active Ruby projects.
+**84** open issues (51 labeled for beginners) across **27** active Ruby projects.
 
 [Ruby quickstart](../../languages/ruby.md) · [RSS feed](https://radar.tanbirramim.com/feeds/ruby.xml)
 
-> Updated automatically on **2026-12-26 12:45 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-26 21:50 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://radar.tanbirramim.com/). New here? Start with the [guide](../../guide/README.md).
 
@@ -24,6 +24,7 @@
 | [就職サポートページの「出来ます」を「できます」にする](https://github.com/fjordllc/bootcamp/issues/10865) | [fjordllc/bootcamp](https://github.com/fjordllc/bootcamp) | 297 | 🟢 beginner | 2026-12-16 |  |
 | [Upload with tags with tag with a hyphen symbol creates multiple tags](https://github.com/manyfold3d/manyfold/issues/2704) 💬 10 | [manyfold3d/manyfold](https://github.com/manyfold3d/manyfold) | 2.3k | 🟢 beginner | 2026-12-11 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/manyfold3d/manyfold/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Allow priority to be globally disabled/ignored](https://github.com/bensheldon/good_job/issues/1065) 💬 3 | [bensheldon/good_job](https://github.com/bensheldon/good_job) | 3k | 🟡 help wanted | 2026-12-10 | [📘 guide](https://github.com/bensheldon/good_job/blob/HEAD/CONTRIBUTING.md) |
+| [Refactor 'TagQuery#parse_query''s metatag matching switch to use a jump table](https://github.com/e621ng/glutamate/issues/1766) 💬 1 | [e621ng/glutamate](https://github.com/e621ng/glutamate) | 617 | 🟡 help wanted | 2026-12-04 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/e621ng/glutamate/blob/HEAD/CONTRIBUTING.md) |
 | [Write real specs for LearningHours::VolunteersController and Users::SessionsController](https://github.com/rubyforgood/casa/issues/7469) 💬 1 | [rubyforgood/casa](https://github.com/rubyforgood/casa) | 386 | 🟢 beginner | 2026-12-04 | [📘 guide](https://github.com/rubyforgood/casa/blob/HEAD/CONTRIBUTING.md) |
 | [Full translation into Portuguese](https://github.com/manyfold3d/manyfold/issues/2797) 💬 2 | [manyfold3d/manyfold](https://github.com/manyfold3d/manyfold) | 2.3k | 🟡 help wanted | 2026-12-01 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/manyfold3d/manyfold/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Write real specs for the 4 stubbed decorator specs](https://github.com/rubyforgood/casa/issues/7468) 💬 1 | [rubyforgood/casa](https://github.com/rubyforgood/casa) | 386 | 🟢 beginner | 2026-12-01 | [📘 guide](https://github.com/rubyforgood/casa/blob/HEAD/CONTRIBUTING.md) |

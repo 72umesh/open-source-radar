@@ -81,6 +81,9 @@
   // Higher is a better first issue. comfort "new" only takes beginner-labelled issues.
   function score(issue, repo, now = Date.now()) {
     let total = issue.level === "beginner" ? 3 : 0;
+    // Docs issues are often a gentler first contribution. One point breaks ties in their favour
+    // without letting the label outrank freshness, quiet threads or a project that merges.
+    if (isDocsIssue(issue)) total += 1;
     const age = ageDays(issue.created, now);
     if (age <= 14) total += 2;
     else if (age > 120) total -= 1;

@@ -63,6 +63,16 @@ test("a stalled project scores below a responsive one", () => {
   assert.ok(score(issue({ comments: 0 }), repo(), NOW) > score(issue({ comments: 10 }), repo(), NOW));
 });
 
+test("documentation issues get a small recommendation boost", () => {
+  const ordinary = score(issue({ labels: ["bug"] }), repo(), NOW);
+  assert.equal(score(issue({ labels: ["documentation"] }), repo(), NOW), ordinary + 1);
+  assert.equal(score(issue({ labels: ["type: docs"] }), repo(), NOW), ordinary + 1);
+  // A quiet code issue still beats a docs issue with a busy thread.
+  const quietCode = score(issue({ labels: ["bug"], comments: 0 }), repo(), NOW);
+  const busyDocs = score(issue({ labels: ["docs"], comments: 5 }), repo(), NOW);
+  assert.ok(quietCode > busyDocs);
+});
+
 test("best bets honour language and comfort, and take one issue per project", () => {
   const issues = [
     issue({ repo: "a/one", number: 1 }),

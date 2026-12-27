@@ -1,10 +1,10 @@
 # Lua issues
 
-**34** open issues (22 labeled for beginners) across **11** active Lua projects.
+**33** open issues (22 labeled for beginners) across **10** active Lua projects.
 
 [Lua quickstart](../../languages/lua.md) · [RSS feed](https://radar.tanbirramim.com/feeds/lua.xml)
 
-> Updated automatically on **2026-12-27 12:48 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-27 22:25 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://radar.tanbirramim.com/). New here? Start with the [guide](../../guide/README.md).
 
@@ -29,11 +29,10 @@
 | [Add more data for India](https://github.com/public-transport/transitous/issues/2144) 💬 3 | [public-transport/transitous](https://github.com/public-transport/transitous) | 794 | 🟢 beginner | 2026-11-16 | 📄 AI policy |
 | [New Feed for NCRTC (Regional train)](https://github.com/public-transport/transitous/issues/1622) 💬 4 | [public-transport/transitous](https://github.com/public-transport/transitous) | 794 | 🟢 beginner | 2026-11-09 | 📄 AI policy |
 | [Corroy depth charge issues](https://github.com/beyond-all-reason/Beyond-All-Reason/issues/3845) 💬 3 | [beyond-all-reason/Beyond-All-Reason](https://github.com/beyond-all-reason/Beyond-All-Reason) | 4.4k | 🟢 beginner | 2026-11-02 | ⚠️ AI restricted · ✍️ CLA · [📘 guide](https://github.com/beyond-all-reason/Beyond-All-Reason/blob/HEAD/CONTRIBUTING.md) |
-| [Cracker cards softlock with other mods active](https://github.com/Firch/Bunco/issues/70) | [Firch/Bunco](https://github.com/Firch/Bunco) | 216 | 🟡 help wanted | 2026-10-29 |  |
 | [Nano turrets stay permanently idle if tasked to assist something that's out of range](https://github.com/beyond-all-reason/Beyond-All-Reason/issues/2445) 💬 7 | [beyond-all-reason/Beyond-All-Reason](https://github.com/beyond-all-reason/Beyond-All-Reason) | 4.4k | 🟢 beginner | 2026-10-27 | ⚠️ AI restricted · ✍️ CLA · [📘 guide](https://github.com/beyond-all-reason/Beyond-All-Reason/blob/HEAD/CONTRIBUTING.md) |
 | [Gamepad/controller support](https://github.com/CorsixTH/CorsixTH/issues/3176) 💬 3 | [CorsixTH/CorsixTH](https://github.com/CorsixTH/CorsixTH) | 4.8k | 🟡 help wanted | 2026-10-25 | [📘 guide](https://github.com/CorsixTH/CorsixTH/blob/HEAD/CONTRIBUTING.md) |
-| [Wanted: List of EICAS messages](https://github.com/Stratosphere-Studios/777-300ER/issues/142) 💬 11 | [Stratosphere-Studios/777-300ER](https://github.com/Stratosphere-Studios/777-300ER) | 222 | 🟡 help wanted | 2026-10-21 |  |
 | [Implement LAN Multiplayer System And Mode](https://github.com/CorsixTH/CorsixTH/issues/386) 💬 54 | [CorsixTH/CorsixTH](https://github.com/CorsixTH/CorsixTH) | 4.8k | 🟡 help wanted | 2026-10-19 | [📘 guide](https://github.com/CorsixTH/CorsixTH/blob/HEAD/CONTRIBUTING.md) |
+| [🐛 migration needed: mobs speed enhancements](https://github.com/LandSandBoat/server/issues/4757) 💬 1 | [LandSandBoat/server](https://github.com/LandSandBoat/server) | 535 | 🟢 beginner | 2026-10-14 | [📘 guide](https://github.com/LandSandBoat/server/blob/HEAD/CONTRIBUTING.md) |
 | [\[Bug\] Missing room explosion animation](https://github.com/CorsixTH/CorsixTH/issues/2556) 💬 7 | [CorsixTH/CorsixTH](https://github.com/CorsixTH/CorsixTH) | 4.8k | 🟡 help wanted | 2026-10-08 | [📘 guide](https://github.com/CorsixTH/CorsixTH/blob/HEAD/CONTRIBUTING.md) |
 | [feature: Prompting through lua](https://github.com/carlos-algms/agentic.nvim/issues/316) 💬 4 | [carlos-algms/agentic.nvim](https://github.com/carlos-algms/agentic.nvim) | 676 | 🟡 help wanted | 2026-10-05 | [📘 guide](https://github.com/carlos-algms/agentic.nvim/blob/HEAD/CONTRIBUTING.md) |
 | [Support for integrating with ClaudeCode's AskUserQuestion](https://github.com/carlos-algms/agentic.nvim/issues/274) 💬 9 | [carlos-algms/agentic.nvim](https://github.com/carlos-algms/agentic.nvim) | 676 | 🟡 help wanted | 2026-10-04 | [📘 guide](https://github.com/carlos-algms/agentic.nvim/blob/HEAD/CONTRIBUTING.md) |
@@ -42,7 +41,7 @@
 | [docs: Rework the service discovery documentation in general and Eureka in particular](https://github.com/apache/apisix/issues/7342) 💬 3 | [apache/apisix](https://github.com/apache/apisix) | 17.5k | 🟢 beginner | 2026-09-19 | ✍️ CLA · [📘 guide](https://github.com/apache/apisix/blob/HEAD/CONTRIBUTING.md) |
 | [Chewbacca patients should be able to transform into females when they die](https://github.com/CorsixTH/CorsixTH/issues/177) 💬 12 | [CorsixTH/CorsixTH](https://github.com/CorsixTH/CorsixTH) | 4.8k | 🟡 help wanted | 2026-09-16 | [📘 guide](https://github.com/CorsixTH/CorsixTH/blob/HEAD/CONTRIBUTING.md) |
 | [Locations with known existing but non-public feeds](https://github.com/public-transport/transitous/issues/585) 💬 10 | [public-transport/transitous](https://github.com/public-transport/transitous) | 794 | 🟢 beginner | 2026-09-11 | 📄 AI policy |
-| [Fix treadmarks](https://github.com/FAForever/fa/issues/4656) 💬 3 | [FAForever/fa](https://github.com/FAForever/fa) | 269 | 🟢 beginner | 2026-09-09 | [📘 guide](https://github.com/FAForever/fa/blob/HEAD/CONTRIBUTING.md) |
 | [Query files (and other Lisp dialects) are missing indentation support](https://github.com/nvim-treesitter/nvim-treesitter/issues/2397) 💬 7 | [nvim-treesitter/nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter) | 14.7k | 🟢 beginner | 2026-08-10 | [📘 guide](https://github.com/nvim-treesitter/nvim-treesitter/blob/HEAD/CONTRIBUTING.md) |
 | [Integrate Swedish realtime feeds](https://github.com/public-transport/transitous/issues/125) 💬 7 | [public-transport/transitous](https://github.com/public-transport/transitous) | 794 | 🟢 beginner | 2026-08-06 | 📄 AI policy |
+| [Home Manager (nix) config is not supported with the lua version](https://github.com/zjeffer/split-monitor-workspaces/issues/293) 💬 6 | [zjeffer/split-monitor-workspaces](https://github.com/zjeffer/split-monitor-workspaces) | 818 | 🟡 help wanted | 2026-07-06 | 📄 AI policy · [📘 guide](https://github.com/zjeffer/split-monitor-workspaces/blob/HEAD/CONTRIBUTING.md) |
 | [Add feeds from TUMI Datahub](https://github.com/public-transport/transitous/issues/584) 💬 2 | [public-transport/transitous](https://github.com/public-transport/transitous) | 794 | 🟢 beginner | 2026-07-02 | 📄 AI policy |

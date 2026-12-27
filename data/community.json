@@ -262,6 +262,11 @@
    "avatar": "https://avatars.githubusercontent.com/u/60577287?v=4"
   },
   {
+   "login": "eshwarigs",
+   "contributions": 2,
+   "avatar": "https://avatars.githubusercontent.com/u/371001254?v=4"
+  },
+  {
    "login": "gopikrishnamahalingam",
    "contributions": 2,
    "avatar": "https://avatars.githubusercontent.com/u/241567481?v=4"
@@ -555,11 +560,6 @@
    "login": "EricJMcDermott",
    "contributions": 1,
    "avatar": "https://avatars.githubusercontent.com/u/20500498?v=4"
-  },
-  {
-   "login": "eshwarigs",
-   "contributions": 1,
-   "avatar": "https://avatars.githubusercontent.com/u/371001254?v=4"
   },
   {
    "login": "EugeneNeverov",
@@ -1012,6 +1012,11 @@
    "avatar": "https://avatars.githubusercontent.com/u/285989067?v=4"
   },
   {
+   "login": "xingyueweiwei",
+   "contributions": 1,
+   "avatar": "https://avatars.githubusercontent.com/u/329614481?v=4"
+  },
+  {
    "login": "yash-sharmaji",
    "contributions": 1,
    "avatar": "https://avatars.githubusercontent.com/u/231248727?v=4"
@@ -1025,8 +1030,8 @@
  "stats": {
   "source": "GitHub API, merged pull requests on TanbirRamim/open-source-radar; outside = author is not the owner or a bot",
   "as_of": "2026-12-27",
-  "outside_contributors": 190,
-  "outside_merged_prs": 344,
+  "outside_contributors": 191,
+  "outside_merged_prs": 346,
   "median_merge_minutes": 59,
   "p75_merge_hours": 4.0,
   "p90_merge_hours": 17.6,
@@ -1037,16 +1042,28 @@
    "2026-09": 6,
    "2026-10": 106,
    "2026-11": 57,
-   "2026-12": 175
+   "2026-12": 177
   },
   "new_outside_contributors_per_month": {
    "2026-09": 6,
    "2026-10": 76,
    "2026-11": 32,
-   "2026-12": 76
+   "2026-12": 77
   }
  },
  "recent_merged": [
+  {
+   "number": 1060,
+   "title": "Give documentation issues a recommendation boost Feature/ai issue recommendations",
+   "login": "eshwarigs",
+   "merged_at": "2026-12-27T15:57:04Z"
+  },
+  {
+   "number": 1061,
+   "title": "Add newcomer readiness check next to the badge builder (#1059)",
+   "login": "xingyueweiwei",
+   "merged_at": "2026-12-27T15:57:00Z"
+  },
   {
    "number": 1058,
    "title": "Show maintainers how to write a first issue with a testable outcome",
@@ -1274,18 +1291,6 @@
    "title": "docs: translate first pull request guide to Serbian",
    "login": "laozhej",
    "merged_at": "2026-12-17T09:02:05Z"
-  },
-  {
-   "number": 934,
-   "title": "docs: translate glossary to Arabic",
-   "login": "laozhej",
-   "merged_at": "2026-12-17T09:00:57Z"
-  },
-  {
-   "number": 933,
-   "title": "docs(pl): translate chapter 7 communication guide",
-   "login": "kumarayush08740-rgb",
-   "merged_at": "2026-12-17T08:57:04Z"
   }
  ],
  "good_first_issues": [

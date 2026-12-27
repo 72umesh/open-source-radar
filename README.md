@@ -28,7 +28,7 @@ Every issue on Radar is open, has nobody assigned and no linked pull request, an
 | Applying to GSoC, Outreachy or LFX | [Programs and deadlines](https://radar.tanbirramim.com/programs/), with dates and a calendar feed |
 | More into docs, translation or design | [Documentation issues](https://radar.tanbirramim.com/issues/?signal=docs), [Radar's translation issues](https://github.com/TanbirRamim/open-source-radar/issues?q=is%3Aissue+is%3Aopen+label%3Atranslation) and [contributions that aren't code](guide/01-why-contribute.md#contributions-that-are-not-code) |
 | A maintainer | [Get your project's badge](https://radar.tanbirramim.com/badge/), check its [welcomeness score](https://radar.tanbirramim.com/welcoming/) and read [how projects get listed](#how-issues-are-selected). Not showing up? [Ask to be listed](https://github.com/TanbirRamim/open-source-radar/issues/new?template=add-project.yml) |
-| A teacher or club organiser | [The guide](guide/README.md) to teach from and [your first PR](https://radar.tanbirramim.com/first-pr/) as the checklist. Share a filtered link like [Python, beginner labels](https://radar.tanbirramim.com/issues/?language=Python&level=beginner) |
+| A teacher or club organiser | [Run a first-PR session](docs/session-kit.md) for the 90-minute plan, [the guide](guide/README.md) to teach from and [your first PR](https://radar.tanbirramim.com/first-pr/) as the checklist. Share a filtered link like [Python, beginner labels](https://radar.tanbirramim.com/issues/?language=Python&level=beginner) |
 
 ## What's on Radar
 
@@ -331,7 +331,7 @@ Thank you to everyone who has made the radar better:
 - [@aniketShukla1605](https://github.com/aniketShukla1605): tests for the weekly digest dry run and empty week ([#764](https://github.com/TanbirRamim/open-source-radar/pull/764))
 - [@Divyanshgupta2580](https://github.com/Divyanshgupta2580): the Docs chip on documentation issue cards ([#769](https://github.com/TanbirRamim/open-source-radar/pull/769))
 - [@MonarcH-22](https://github.com/MonarcH-22): documentation issue links on the beginner pages ([#770](https://github.com/TanbirRamim/open-source-radar/pull/770))
-- [@AmmarBasha2011](https://github.com/AmmarBasha2011): real lastmod dates for the archived stats months in the sitemap ([#775](https://github.com/TanbirRamim/open-source-radar/pull/775)); the "Most welcoming project" sort ([#1013](https://github.com/TanbirRamim/open-source-radar/pull/1013))
+- [@AmmarBasha2011](https://github.com/AmmarBasha2011): real lastmod dates for the archived stats months in the sitemap ([#775](https://github.com/TanbirRamim/open-source-radar/pull/775)); the "Most welcoming project" sort ([#1013](https://github.com/TanbirRamim/open-source-radar/pull/1013)); the session kit for first-PR sessions ([#1057](https://github.com/TanbirRamim/open-source-radar/pull/1057))
 - [@jenilsoni01](https://github.com/jenilsoni01): the j / k shortcuts that move between issues on the website ([#776](https://github.com/TanbirRamim/open-source-radar/pull/776))
 - [@onkarrishabh](https://github.com/onkarrishabh): the Hindi translation of chapter 2, which completes the Hindi guide ([#777](https://github.com/TanbirRamim/open-source-radar/pull/777))
 - [@marcelobregoli](https://github.com/marcelobregoli): tests for the UTC clock helper ([#778](https://github.com/TanbirRamim/open-source-radar/pull/778))

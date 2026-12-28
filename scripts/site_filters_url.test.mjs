@@ -6,7 +6,7 @@ import vm from "node:vm";
 const appSource = readFileSync(new URL("../site/assets/app.js", import.meta.url), "utf8");
 
 function extractFunction(source, name) {
-  const match = source.match(new RegExp(`  function ${name}\\([^)]*\\) \\{[\\s\\S]*?\\n  \\}`));
+  const match = source.match(new RegExp(`  function ${name}\\([^\n]*\\) \\{[\\s\\S]*?\\n  \\}`));
   assert.ok(match, `expected ${name}() in site/assets/app.js`);
   return match[0];
 }
@@ -41,13 +41,45 @@ test("advancedFilterCount returns 0 when no filters are active", () => {
   assert.equal(advancedFilterCount({ language: "Python", level: "beginner", q: "tests" }), 0);
 });
 
-test("advancedFilterCount ignores sort=updated and counts other sorts", () => {
-  assert.equal(advancedFilterCount({ sort: "updated" }), 0);
-  assert.equal(advancedFilterCount({ sort: "stars" }), 1);
-  assert.equal(advancedFilterCount({ sort: "newest" }), 1);
-  assert.equal(advancedFilterCount({ topic: "web", rules: "no-cla", sort: "updated" }), 2);
-  assert.equal(advancedFilterCount({ topic: "web", rules: "no-cla", sort: "stars" }), 3);
-  assert.equal(advancedFilterCount({ topic: "web", rules: "no-cla", activity: "7", signal: "no-comments", sort: "stars" }), 5);
+test("advancedFilterCount counts only folded filters, regardless of sort", () => {
+  for (const sort of ["updated", "stars", "newest", "best"]) {
+    assert.equal(advancedFilterCount({ sort }), 0);
+    assert.equal(advancedFilterCount({ topic: "web", rules: "no-cla", sort }), 2);
+    assert.equal(advancedFilterCount({ topic: "web", rules: "no-cla", activity: "7", signal: "no-comments", sort }), 4);
+  }
+});
+
+test("shared issue URLs keep the folded-filter count independent of sort", () => {
+  const button = { setAttribute() {} };
+  const labelContext = {
+    moreFiltersButton: button,
+    form: { classList: { contains() { return false; } } },
+    numberFormat: new Intl.NumberFormat("en"),
+    advancedFilterCount,
+    t(key, { count } = {}) {
+      return key === "filters.moreCount" ? `More filters (${count} on)` : "More filters";
+    },
+  };
+  vm.runInNewContext(extractFunction(appSource, "updateMoreFilters"), labelContext);
+
+  for (const [path, label] of [
+    ["/issues/?level=beginner&sort=best", "More filters"],
+    ["/issues/?topic=cli&sort=best", "More filters (1 on)"],
+  ]) {
+    const url = new URL(path, "https://radar.tanbirramim.com");
+    labelContext.updateMoreFilters(Object.fromEntries(url.searchParams));
+    assert.equal(button.textContent, label);
+  }
+});
+
+test("the toggle counts exactly the filters that fold on phones", () => {
+  // If a counted filter weren't folded, or a folded one weren't counted, a shared link could hide
+  // an active filter behind "More filters" with no count. Sort stays visible, so it isn't counted.
+  const page = readFileSync(new URL("../site/issues/index.html", import.meta.url), "utf8");
+  const folded = [...page.matchAll(/<label class="field field-advanced">[\s\S]*?<select name="([a-z]+)"/g)].map((m) => m[1]);
+  assert.deepEqual(folded.sort(), ["activity", "rules", "signal", "topic"]);
+  for (const name of folded) assert.equal(advancedFilterCount({ [name]: "x" }), 1, name);
+  assert.match(page, /<label class="field">\s*<span data-i18n="filters\.sort">/);
 });
 
 test("writeUrl omits empty values and sort=updated", () => {
@@ -169,8 +201,8 @@ test("renderQuery preserves search filters", () => {
 test("the welcoming sort round-trips through the URL", () => {
   writeUrl({ sort: "welcoming", q: "" });
   assert.equal(lastUrl, "?sort=welcoming");
-  // Any sort other than the default counts as an advanced filter, so the badge and the reset button agree.
-  assert.equal(advancedFilterCount({ sort: "welcoming" }), 1);
+  // The sort still round-trips, but is not a folded filter.
+  assert.equal(advancedFilterCount({ sort: "welcoming" }), 0);
 });
 
 test("the welcoming-only signal round-trips through the URL", () => {
